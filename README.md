@@ -4,9 +4,9 @@ python project
 <!-- docs:configuration:c9e97a99 -->
 ## Configuration
 
-Most settings for helper-python have sensible defaults, but deployments usually override a few of them.
+Runtime settings are read from configuration files and environment variables.
 
-- Restart the process after changing connection settings.
-- Put local overrides in the untracked configuration file.
-- Prefer environment variables in CI and production.
+- Do not commit secrets, tokens or private keys.
+- Log the effective configuration at startup without printing secrets.
+- Use different configuration per environment.
 <!-- /docs:configuration:c9e97a99 -->
